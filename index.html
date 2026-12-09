@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>聪明钱雷达</title>
+<meta name="description" content="Hyperliquid 链上盈利钱包发现与实时监控">
+<meta name="theme-color" content="#0a0d14">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<aside class="side">
+  <div class="brand"><img src="assets/icon.svg" alt="" width="30" height="30"><div><div id="brandName" class="bn">聪明钱雷达</div><div id="brandEn" class="be">Smart Money Radar</div></div></div>
+  <nav class="nav">
+    <a href="#/" data-r=""><span class="ni">◫</span>总览</a>
+    <a href="#/discover" data-r="discover"><span class="ni">◎</span>发现聪明钱</a>
+    <a href="#/watch" data-r="watch"><span class="ni">☆</span>监控名单</a>
+    <a href="#/feed" data-r="feed"><span class="ni">⚡</span>实时动态</a>
+    <a href="#/consensus" data-r="consensus"><span class="ni">⇅</span>多空共识</a>
+    <a href="#/settings" data-r="settings"><span class="ni">⚙</span>设置</a>
+  </nav>
+  <div class="side-foot">数据来自 Hyperliquid 链上公开数据<br>不构成投资建议</div>
+</aside>
+<div class="body">
+  <header class="top">
+    <button id="menuBtn" class="icon-btn menu" aria-label="菜单">☰</button>
+    <h1 id="pageTitle">总览</h1>
+    <div class="search"><span>⌕</span><input id="search" placeholder="输入钱包地址查看详情，回车" autocomplete="off"></div>
+    <div id="status" class="status"></div>
+  </header>
+  <main id="main"></main>
+</div>
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
